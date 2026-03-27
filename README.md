@@ -50,9 +50,7 @@ cargo run -- summary --path <project_path>
 
 ## 📸 Example
 
-```bash
-cargo run -- analyze --path D:\Projects\App
-```
+<img width="1918" height="923" alt="image" src="https://github.com/user-attachments/assets/4ea0ac01-e208-422b-b34a-d16d842b850c" />
 
 ---
 
